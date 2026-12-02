@@ -1,4 +1,7 @@
 # Viessmann Gridbox Connector
+
+> **Deprecated:** This MQTT add-on is being phased out. E.ON Home users should [switch to gridX GridBox via HACS / Marketplace](https://github.com/unl0ck/homeassistant-addon-viessmann-gridbox#migrate-to-gridx-gridbox).
+
 **Not an Official Viessmann Addon**
 
 _Fetch live data from your Viessmann Gridbox_

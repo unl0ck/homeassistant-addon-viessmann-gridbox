@@ -1,5 +1,7 @@
 # Home Assistant Add-on: GridboxConnector
 
+> **Deprecated:** This MQTT add-on is being phased out. E.ON Home users should [switch to gridX GridBox via HACS / Marketplace](https://github.com/unl0ck/homeassistant-addon-viessmann-gridbox#migrate-to-gridx-gridbox).
+
 Fetch your Energy data from the Eon Gridbox Cloud
 
 ## How to use
